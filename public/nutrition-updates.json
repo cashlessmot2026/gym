@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:53:26.558Z",
+  "updated": "2026-12-08T00:16:10.427Z",
   "source": "PubMed (NIH E-utilities)",
   "items": [
     {
@@ -69,6 +69,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42887879/"
     },
     {
+      "title": "Hydration management for athletes (2026): A joint consensus statement endorsed by the Sports Nutrition Branch of the China Sport Science Society and the Sports Nutrition Branch & Drinking Water Health Branch of the Chinese Nutrition Society",
+      "source": "Sports medicine and health science",
+      "date": "2026 Nov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116170/"
+    },
+    {
       "title": "UCI Sports Nutrition Project: Position Statement on Nutrition for Cycling",
       "source": "International journal of sport nutrition and exercise metabolism",
       "date": "2026 Nov 1",
@@ -85,12 +91,6 @@
       "source": "Frontiers in nutrition",
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42529644/"
-    },
-    {
-      "title": "Branched-chain amino acid supplementation and endurance performance: reporting guidelines and systematic review of biochemical vs clinical evidence",
-      "source": "The Physician and sportsmedicine",
-      "date": "2026 Jun",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41655197/"
     }
   ]
 }
